@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Yantram | India's Construction Supply Chain, Finally Fixed.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#131313",
+          "on-secondary-fixed": "#0c1f17",
+          "error": "#ffb4ab",
+          "error-container": "#93000a",
+          "tertiary-container": "#c7b9a7",
+          "surface-container": "#201f1f",
+          "outline-variant": "#504533",
+          "inverse-primary": "#7a5900",
+          "primary": "#ffd070",
+          "surface-container-highest": "#353534",
+          "on-surface-variant": "#d4c5ac",
+          "on-tertiary": "#382f22",
+          "surface-variant": "#353534",
+          "on-tertiary-container": "#53493b",
+          "on-primary-fixed-variant": "#5c4200",
+          "inverse-on-surface": "#313030",
+          "tertiary-fixed": "#efe0cd",
+          "primary-container": "#eeb103",
+          "secondary-fixed-dim": "#b6ccbf",
+          "surface-container-high": "#2a2a2a",
+          "outline": "#9c8f79",
+          "surface-tint": "#fbbc1b",
+          "secondary-container": "#3a4d44",
+          "on-tertiary-fixed": "#221a0f",
+          "on-tertiary-fixed-variant": "#4f4537",
+          "surface": "#131313",
+          "surface-bright": "#393939",
+          "primary-fixed": "#ffdea1",
+          "on-primary-fixed": "#261900",
+          "secondary-fixed": "#d2e8db",
+          "primary-fixed-dim": "#fbbc1b",
+          "on-surface": "#e5e2e1",
+          "on-secondary-fixed-variant": "#384b42",
+          "secondary": "#b6ccbf",
+          "on-background": "#e5e2e1",
+          "tertiary-fixed-dim": "#d3c4b2",
+          "tertiary": "#e3d5c2",
+          "on-primary-container": "#614600",
+          "surface-dim": "#131313",
+          "surface-container-low": "#1c1b1b",
+          "surface-container-lowest": "#0e0e0e",
+          "on-error-container": "#ffdad6",
+          "on-primary": "#402d00",
+          "on-secondary": "#21342c",
+          "inverse-surface": "#e5e2e1",
+          "on-secondary-container": "#a8bdb1",
+          "on-error": "#690005"
+        },
+        fontFamily: {
+          "headline": ["Inter"],
+          "body": ["Inter"],
+          "label": ["Space Grotesk"]
+        },
+        borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+    vertical-align: middle;
+  }
+  .text-glow {
+    text-shadow: 0 0 20px rgba(238, 177, 3, 0.4);
+  }
+  .noise-overlay {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    opacity: 0.03;
+  }
+  html { scroll-behavior: smooth; }
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary">
+
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-xl shadow-2xl shadow-black/40 h-20">
+  <div class="flex justify-between items-center h-full px-8 max-w-[1440px] mx-auto">
+    <a href="index.html" class="text-2xl font-black tracking-tighter text-[#E5E2E1] uppercase font-headline">YANTRAM</a>
+    <div class="hidden md:flex items-center gap-8 font-headline font-bold tracking-tight">
+      <a class="text-[#FFD070] border-b-2 border-[#EEB103] pb-1" href="#solutions">Solutions</a>
+      <a class="text-[#E5E2E1]/70 hover:text-[#E5E2E1] transition-colors" href="#platform">Platform</a>
+      <a class="text-[#E5E2E1]/70 hover:text-[#E5E2E1] transition-colors" href="#impact">Impact</a>
+      <a class="text-[#E5E2E1]/70 hover:text-[#E5E2E1] transition-colors" href="#roadmap">Roadmap</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="login.html" class="hidden lg:block font-label uppercase tracking-widest text-xs text-on-surface/70 hover:text-primary transition-colors">Login</a>
+      <a href="get-started.html" class="bg-gradient-to-br from-primary-container to-primary text-on-primary font-headline font-extrabold px-6 py-2 rounded-lg text-sm uppercase tracking-wider active:scale-95 duration-150 shadow-lg shadow-primary/20 transition-all hover:opacity-90">
+        Get Started
+      </a>
+    </div>
+    <!-- Mobile menu button -->
+    <button id="mobileMenuBtn" class="md:hidden text-on-surface" aria-label="Open menu">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+  </div>
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-[#131313]/95 backdrop-blur-xl border-t border-outline-variant/20 px-8 py-6 space-y-4">
+    <a class="block text-[#FFD070] font-bold uppercase tracking-tight" href="#solutions">Solutions</a>
+    <a class="block text-[#E5E2E1]/70 hover:text-[#E5E2E1] font-bold uppercase tracking-tight transition-colors" href="#platform">Platform</a>
+    <a class="block text-[#E5E2E1]/70 hover:text-[#E5E2E1] font-bold uppercase tracking-tight transition-colors" href="#impact">Impact</a>
+    <a class="block text-[#E5E2E1]/70 hover:text-[#E5E2E1] font-bold uppercase tracking-tight transition-colors" href="#roadmap">Roadmap</a>
+    <a href="login.html" class="block font-label uppercase tracking-widest text-xs text-on-surface/70 hover:text-primary transition-colors">Login</a>
+    <a href="get-started.html" class="inline-block bg-gradient-to-br from-primary-container to-primary text-on-primary font-headline font-extrabold px-6 py-2 rounded-lg text-sm uppercase tracking-wider">Get Started</a>
+  </div>
+</nav>
+
+<main class="relative">
+  <div class="absolute inset-0 noise-overlay pointer-events-none"></div>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img class="w-full h-full object-cover opacity-40 grayscale hover:grayscale-0 transition-all duration-1000"
+           alt="Dusk view of a modern high-rise construction site with cranes"
+           src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9n18AkeBOPLIfBnx0ZNypTITxdwrwXHE-saMfolnAPZilENlnrsTjHmBrlV9foRFKshRnxM8VVwDNwlr5ITcJxcPg3OfmI3BnnUkcoyy34hS7j5i8Yb-E19udC80MC2Ra2fAQTlP2079prmCd6LFQFjBVg63lF4K5IkLnXXlr4lcDXZC1I9jB3eg3fX93qf-xHSTpYnjoRQ-VYkHJON-o02H1FbfBKBhTfxOasEn-QtcItQFAytco4YVZchQjDLLqwgezDe7RaPY4"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/60 to-transparent"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-surface to-transparent"></div>
+    </div>
+    <div class="relative z-10 max-w-[1440px] mx-auto px-8 w-full">
+      <div class="max-w-4xl space-y-8">
+        <span class="font-label text-primary tracking-[0.3em] uppercase text-sm block">India's First ConTech Powerhouse</span>
+        <h1 class="text-6xl md:text-8xl font-headline font-black leading-[0.95] tracking-tighter text-on-surface">
+          INDIA'S CONSTRUCTION <br/>
+          <span class="text-primary text-glow">SUPPLY CHAIN</span>, <br/>
+          FINALLY FIXED.
+        </h1>
+        <p class="text-xl md:text-2xl text-on-surface/70 max-w-2xl font-light leading-relaxed">
+          On-demand equipment rental, materials procurement, and credit — all in one platform. Built for builders. Built for vendors.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 pt-4">
+          <a href="get-started.html" class="bg-primary text-on-primary font-headline font-black py-4 px-10 rounded-lg text-lg uppercase tracking-widest hover:bg-primary-container transition-colors text-center active:scale-95">
+            Post a Request
+          </a>
+          <a href="vendor.html" class="border-2 border-outline/30 text-on-surface font-headline font-black py-4 px-10 rounded-lg text-lg uppercase tracking-widest hover:bg-surface-bright transition-colors backdrop-blur-md text-center active:scale-95">
+            Join as a Vendor
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem Statement -->
+  <section class="py-32 bg-surface-container-low" id="solutions">
+    <div class="max-w-[1440px] mx-auto px-8">
+      <div class="grid lg:grid-cols-2 gap-20 items-end mb-24">
+        <div class="space-y-6">
+          <span class="font-label text-primary uppercase tracking-widest text-sm">The Reality Check</span>
+          <h2 class="text-5xl font-headline font-bold leading-tight">India is building the 21st century with 19th-century procurement.</h2>
+        </div>
+        <p class="text-on-surface/50 text-xl font-light leading-relaxed max-w-lg">
+          We tackle the systemic inefficiencies that bleed margins and delay the progress of a nation.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-px bg-outline-variant/20">
+        <div class="bg-surface p-12 space-y-8">
+          <h3 class="font-label text-2xl text-primary flex items-center gap-3">
+            <span class="material-symbols-outlined">construction</span> For Builders
+          </h3>
+          <ul class="space-y-6">
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-error mt-1">error</span>
+              <div>
+                <h4 class="font-bold text-on-surface mb-1 uppercase tracking-tight">Fragmented Market</h4>
+                <p class="text-on-surface/60 text-sm">Wasting 10+ hours weekly calling unvetted vendors.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-error mt-1">error</span>
+              <div>
+                <h4 class="font-bold text-on-surface mb-1 uppercase tracking-tight">Uncertain Quality</h4>
+                <p class="text-on-surface/60 text-sm">Lack of material standards leading to structural risks.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="bg-surface p-12 space-y-8">
+          <h3 class="font-label text-2xl text-secondary flex items-center gap-3">
+            <span class="material-symbols-outlined">inventory</span> For Vendors
+          </h3>
+          <ul class="space-y-6">
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-error mt-1">error</span>
+              <div>
+                <h4 class="font-bold text-on-surface mb-1 uppercase tracking-tight">Idle Inventory</h4>
+                <p class="text-on-surface/60 text-sm">Expensive machinery sitting unused due to zero visibility.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-error mt-1">error</span>
+              <div>
+                <h4 class="font-bold text-on-surface mb-1 uppercase tracking-tight">Payment Friction</h4>
+                <p class="text-on-surface/60 text-sm">90+ day payment cycles killing operational cashflow.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works (Timeline) -->
+  <section class="py-32 bg-surface" id="platform">
+    <div class="max-w-[1440px] mx-auto px-8">
+      <h2 class="text-center font-label text-primary uppercase tracking-[0.4em] mb-20">The Orchestration Engine</h2>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+        <!-- Step 1 -->
+        <div class="relative group">
+          <div class="h-1 bg-surface-container-high w-full absolute top-8 left-0 hidden md:block">
+            <div class="h-full bg-primary w-0 group-hover:w-full transition-all duration-700"></div>
+          </div>
+          <div class="relative z-10 bg-surface-container-low p-8 rounded-lg border-b-4 border-transparent group-hover:border-primary transition-all">
+            <div class="w-16 h-16 bg-primary text-on-primary flex items-center justify-center rounded-lg mb-6 text-2xl font-black">01</div>
+            <h3 class="font-headline font-bold text-xl mb-4 uppercase tracking-tighter">Builder Posts Needs</h3>
+            <p class="text-on-surface/60 text-sm font-light">Define requirements, site location, and budget on the Yantram dashboard.</p>
+          </div>
+        </div>
+        <!-- Step 2 -->
+        <div class="relative group">
+          <div class="h-1 bg-surface-container-high w-full absolute top-8 left-0 hidden md:block">
+            <div class="h-full bg-primary w-0 group-hover:w-full transition-all duration-700"></div>
+          </div>
+          <div class="relative z-10 bg-surface-container-low p-8 rounded-lg border-b-4 border-transparent group-hover:border-primary transition-all">
+            <div class="w-16 h-16 bg-surface-container-highest text-primary flex items-center justify-center rounded-lg mb-6 text-2xl font-black">02</div>
+            <h3 class="font-headline font-bold text-xl mb-4 uppercase tracking-tighter">Vendors Bid</h3>
+            <p class="text-on-surface/60 text-sm font-light">Verified vendors submit competitive quotes in real-time through the portal.</p>
+          </div>
+        </div>
+        <!-- Step 3 -->
+        <div class="relative group">
+          <div class="h-1 bg-surface-container-high w-full absolute top-8 left-0 hidden md:block">
+            <div class="h-full bg-primary w-0 group-hover:w-full transition-all duration-700"></div>
+          </div>
+          <div class="relative z-10 bg-surface-container-low p-8 rounded-lg border-b-4 border-transparent group-hover:border-primary transition-all">
+            <div class="w-16 h-16 bg-surface-container-highest text-primary flex items-center justify-center rounded-lg mb-6 text-2xl font-black">03</div>
+            <h3 class="font-headline font-bold text-xl mb-4 uppercase tracking-tighter">Yantram Orchestrates</h3>
+            <p class="text-on-surface/60 text-sm font-light">We handle logistics, quality checks, and contract management automatically.</p>
+          </div>
+        </div>
+        <!-- Step 4 -->
+        <div class="relative group">
+          <div class="relative z-10 bg-surface-container-low p-8 rounded-lg border-b-4 border-transparent group-hover:border-primary transition-all">
+            <div class="w-16 h-16 bg-surface-container-highest text-primary flex items-center justify-center rounded-lg mb-6 text-2xl font-black">04</div>
+            <h3 class="font-headline font-bold text-xl mb-4 uppercase tracking-tighter">Settlement</h3>
+            <p class="text-on-surface/60 text-sm font-light">Fast, digital payments triggered upon successful site completion.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="py-32 bg-surface-container-lowest" id="impact">
+    <div class="max-w-[1440px] mx-auto px-8">
+      <div class="mb-20">
+        <h2 class="text-5xl font-headline font-black uppercase tracking-tighter">Heavy-Duty Infrastructure <br/><span class="text-primary">Digitized.</span></h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-surface-container-high p-10 rounded-lg group hover:bg-surface-bright transition-all">
+          <span class="material-symbols-outlined text-4xl text-primary mb-6 block">workspace_premium</span>
+          <h3 class="font-headline font-bold text-xl mb-4 tracking-tight uppercase">Integrated Rental Marketplace</h3>
+          <p class="text-on-surface/60 leading-relaxed font-light">Access excavators, cranes, and concrete mixers instantly from a verified regional pool.</p>
+        </div>
+        <div class="bg-surface-container-high p-10 rounded-lg group hover:bg-surface-bright transition-all">
+          <span class="material-symbols-outlined text-4xl text-primary mb-6 block">bid_landscape</span>
+          <h3 class="font-headline font-bold text-xl mb-4 tracking-tight uppercase">Competitive Bidding System</h3>
+          <p class="text-on-surface/60 leading-relaxed font-light">Proprietary auction algorithms ensuring you never pay more than the fair market rate.</p>
+        </div>
+        <div class="bg-surface-container-high p-10 rounded-lg group hover:bg-surface-bright transition-all">
+          <span class="material-symbols-outlined text-4xl text-primary mb-6 block">verified_user</span>
+          <h3 class="font-headline font-bold text-xl mb-4 tracking-tight uppercase">Guaranteed Settlements</h3>
+          <p class="text-on-surface/60 leading-relaxed font-light">Ironclad escrow and rapid-payout systems to keep vendor operations running smoothly.</p>
+        </div>
+        <div class="bg-surface-container-high p-10 rounded-lg group hover:bg-surface-bright transition-all">
+          <span class="material-symbols-outlined text-4xl text-primary mb-6 block">analytics</span>
+          <h3 class="font-headline font-bold text-xl mb-4 tracking-tight uppercase">Assured Quality &amp; Quantity</h3>
+          <p class="text-on-surface/60 leading-relaxed font-light">Field agents and digital sensors verify every load of cement and steel delivered to your site.</p>
+        </div>
+        <div class="bg-surface-container-high p-10 rounded-lg group hover:bg-surface-bright transition-all">
+          <span class="material-symbols-outlined text-4xl text-primary mb-6 block">local_shipping</span>
+          <h3 class="font-headline font-bold text-xl mb-4 tracking-tight uppercase">Logistics Coordination</h3>
+          <p class="text-on-surface/60 leading-relaxed font-light">End-to-end tracking from the plant to the foundation. Zero manual follow-ups required.</p>
+        </div>
+        <div class="bg-surface-container-high p-10 rounded-lg group hover:bg-surface-bright transition-all">
+          <span class="material-symbols-outlined text-4xl text-primary mb-6 block">speed</span>
+          <h3 class="font-headline font-bold text-xl mb-4 tracking-tight uppercase">Idle Time Reduction Engine</h3>
+          <p class="text-on-surface/60 leading-relaxed font-light">Dynamic re-routing and scheduling to ensure machines aren't burning fuel while standing idle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Bar -->
+  <section class="bg-primary py-12">
+    <div class="max-w-[1440px] mx-auto px-8 overflow-hidden">
+      <div class="flex flex-wrap md:flex-nowrap justify-between items-center gap-12">
+        <div class="flex-1 min-w-[200px]">
+          <p class="font-label text-on-primary font-black text-4xl">₹40 LAKH+</p>
+          <p class="font-label text-on-primary-container text-xs tracking-widest uppercase">Transaction GMV</p>
+        </div>
+        <div class="flex-1 min-w-[200px]">
+          <p class="font-label text-on-primary font-black text-4xl">1,200+</p>
+          <p class="font-label text-on-primary-container text-xs tracking-widest uppercase">Active Sites</p>
+        </div>
+        <div class="flex-1 min-w-[200px]">
+          <p class="font-label text-on-primary font-black text-4xl">40%</p>
+          <p class="font-label text-on-primary-container text-xs tracking-widest uppercase">Idle Inventory Reduction</p>
+        </div>
+        <div class="flex-1 min-w-[200px]">
+          <p class="font-label text-on-primary font-black text-4xl">100%</p>
+          <p class="font-label text-on-primary-container text-xs tracking-widest uppercase">On-Time Payments</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dual Value Prop -->
+  <section class="flex flex-col md:flex-row min-h-[600px]">
+    <div class="flex-1 relative group overflow-hidden">
+      <img class="absolute inset-0 w-full h-full object-cover grayscale brightness-50 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+           alt="Builder reviewing structural blueprints on a tablet at a site"
+           src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKCiXA1udmm7iVdVtazcd0CNCGaBUUe2xPUaPbcyepoyJoerL2LmniLLicfsQvT1_Vmrr8R6vtIglIuAXRxe9bQIi5MI8Bw6DcdHnFjjvVfJ9A4h3fUDX82rlhvkwOJOBLUgLAJ48gtlUhIC8YJHd1AHC5by-b8YLyuA9FBeu0Qc2SQQkO0ZYqYknS5NJsHEMy3ObMVjOWOVIa72JedAQWm5s4502Dnz7IIcrEdfT87V9XZS8cMW3YPoctT72FpX1--Pm6IQw5i9AZ"/>
+      <div class="relative z-10 p-20 flex flex-col justify-end h-full bg-surface/40" style="min-height:600px">
+        <h3 class="text-5xl font-headline font-black text-on-surface mb-6 uppercase tracking-tighter">FOR BUILDERS</h3>
+        <p class="text-xl text-on-surface/80 mb-8 max-w-md font-light">Reduce project delays by 25% with on-demand access to vetted supply chains.</p>
+        <a class="text-primary font-label flex items-center gap-2 uppercase tracking-[0.2em] hover:translate-x-2 transition-transform" href="get-started.html">Explore Solutions <span class="material-symbols-outlined">arrow_forward</span></a>
+      </div>
+    </div>
+    <div class="flex-1 relative group overflow-hidden border-l border-outline-variant/10">
+      <img class="absolute inset-0 w-full h-full object-cover grayscale brightness-50 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+           alt="Heavy excavator working on a large infrastructure project"
+           src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_Xsqd9XXZl7TyepCmttJeSOEEItWqiwAaWQ4P24sX6gqk0DRRb3dZQC73bZ9Md3m5YldkbBnNWl-M98wVETKF0zBaCQD3TTuO9Akl_-utxsrAXAu7c5YFUTaSnV6Y640IPMqzYGF9sIv0K2RyZEJIOalP2QKpv-tc3bT7X_ShNkJCyCEaw8DjWH9T7P0p0KN9i0fvHegTTcTpB6c5CA34ONJS0_I31GOZtJ7oT-XqkwR5fa89bL6Po8NM7NcXvN0iDS5eAWcSBxpG"/>
+      <div class="relative z-10 p-20 flex flex-col justify-end h-full bg-surface/40" style="min-height:600px">
+        <h3 class="text-5xl font-headline font-black text-primary mb-6 uppercase tracking-tighter">FOR VENDORS</h3>
+        <p class="text-xl text-on-surface/80 mb-8 max-w-md font-light">Maximize asset utilization and receive payments within 48 hours of delivery.</p>
+        <a class="text-primary font-label flex items-center gap-2 uppercase tracking-[0.2em] hover:translate-x-2 transition-transform" href="vendor.html">List Your Fleet <span class="material-symbols-outlined">arrow_forward</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof -->
+  <section class="py-32 bg-surface">
+    <div class="max-w-[1440px] mx-auto px-8">
+      <div class="bg-surface-container-low p-16 rounded-lg relative overflow-hidden">
+        <div class="absolute top-0 right-0 p-10 opacity-10">
+          <span class="material-symbols-outlined text-[10rem]">format_quote</span>
+        </div>
+        <div class="max-w-3xl">
+          <p class="text-3xl md:text-4xl font-light italic leading-relaxed mb-10 text-on-surface">
+            "Yantram has fundamentally changed how we manage site logistics. We've saved over 8% in material procurement costs in just three months."
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary font-black font-label text-sm">PD</div>
+            <div>
+              <h4 class="font-headline font-bold uppercase tracking-tight">Project Director</h4>
+              <p class="font-label text-xs text-on-surface/50 tracking-widest">Prestige Group, Bangalore</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section class="py-32 bg-surface-container-low" id="roadmap">
+    <div class="max-w-[1440px] mx-auto px-8">
+      <div class="mb-20">
+        <h2 class="text-4xl font-headline font-black uppercase tracking-tighter">THE ROADMAP</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-12">
+        <div class="space-y-6">
+          <div class="font-label text-primary text-xs tracking-[0.4em] uppercase">Phase 01: NOW</div>
+          <h4 class="text-2xl font-bold uppercase tracking-tight">Bangalore Core</h4>
+          <p class="text-on-surface/50 font-light">Live operations across 1200+ sites. Equipment marketplace and manual material bids active.</p>
+        </div>
+        <div class="space-y-6">
+          <div class="font-label text-on-surface/30 text-xs tracking-[0.4em] uppercase">Phase 02: NEXT</div>
+          <h4 class="text-2xl font-bold uppercase tracking-tight">Predictive Analytics</h4>
+          <p class="text-on-surface/50 font-light">Mysore expansion. Launching AI-driven demand forecasting for materials. Credit lines for top vendors.</p>
+        </div>
+        <div class="space-y-6">
+          <div class="font-label text-on-surface/30 text-xs tracking-[0.4em] uppercase">Phase 03: SOON</div>
+          <h4 class="text-2xl font-bold uppercase tracking-tight">Pan-India Network</h4>
+          <p class="text-on-surface/50 font-light">Chennai &amp; Hyderabad launch. Subscription model for large-scale enterprise builders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Footer Banner -->
+  <section class="py-24 bg-surface px-8">
+    <div class="max-w-[1440px] mx-auto bg-gradient-to-br from-primary-container to-primary p-20 rounded-lg flex flex-col md:flex-row items-center justify-between gap-12">
+      <div class="max-w-xl">
+        <h2 class="text-5xl font-headline font-black text-on-primary uppercase tracking-tighter mb-4">Ready to transform how you build?</h2>
+        <p class="text-on-primary-container text-lg">Join the 150+ vendors already powering India's infrastructure growth.</p>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="get-started.html" class="bg-on-primary text-primary font-headline font-black px-8 py-4 rounded-lg uppercase tracking-wider shadow-xl hover:scale-105 transition-transform text-center">
+          Get Started as a Builder
+        </a>
+        <a href="vendor.html" class="border-2 border-on-primary-container/30 text-on-primary font-headline font-black px-8 py-4 rounded-lg uppercase tracking-wider hover:bg-on-primary/10 transition-colors text-center">
+          List Your Equipment
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-[#131313] w-full border-t border-[#2A2A2A]">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-12 px-8 py-16 max-w-[1440px] mx-auto">
+    <div class="col-span-2 space-y-6">
+      <a href="index.html" class="text-xl font-black text-[#E5E2E1] font-headline tracking-tighter uppercase">YANTRAM</a>
+      <p class="text-[#E5E2E1]/50 text-sm max-w-xs leading-relaxed">Building the digital operating system for India's physical infrastructure.</p>
+    </div>
+    <div class="space-y-4">
+      <h5 class="font-['Space_Grotesk'] uppercase tracking-widest text-xs text-[#EEB103]">Platform</h5>
+      <ul class="space-y-2 text-xs font-['Space_Grotesk'] uppercase tracking-widest text-[#E5E2E1]/50">
+        <li><a class="hover:text-[#FFD070] transition-colors" href="#platform">Procurement</a></li>
+        <li><a class="hover:text-[#FFD070] transition-colors" href="#solutions">Supply Chain</a></li>
+        <li><a class="hover:text-[#FFD070] transition-colors" href="vendor.html">Vendor Portal</a></li>
+      </ul>
+    </div>
+    <div class="space-y-4">
+      <h5 class="font-['Space_Grotesk'] uppercase tracking-widest text-xs text-[#EEB103]">Company</h5>
+      <ul class="space-y-2 text-xs font-['Space_Grotesk'] uppercase tracking-widest text-[#E5E2E1]/50">
+        <li><a class="hover:text-[#FFD070] transition-colors" href="privacy.html">Privacy Policy</a></li>
+        <li><a class="hover:text-[#FFD070] transition-colors" href="terms.html">Terms of Service</a></li>
+        <li><a class="hover:text-[#FFD070] transition-colors" href="careers.html">Careers</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-[1440px] mx-auto px-8 pb-8 text-center md:text-left">
+    <p class="font-['Space_Grotesk'] uppercase tracking-widest text-[10px] text-[#E5E2E1]/30">© 2024 Yantram Technologies. Building India's digital backbone.</p>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  const btn = document.getElementById('mobileMenuBtn');
+  const menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  // Close on link click
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+</script>
+</body>
+</html>

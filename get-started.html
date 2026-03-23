@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Get Started as a Builder | Yantram</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#ffd070","primary-container": "#eeb103","on-primary": "#402d00","on-primary-container": "#614600",
+          "surface": "#131313","surface-container-low": "#1c1b1b","surface-container": "#201f1f",
+          "surface-container-high": "#2a2a2a","surface-container-highest": "#353534","surface-container-lowest": "#0e0e0e",
+          "surface-bright": "#393939","on-surface": "#e5e2e1","on-surface-variant": "#d4c5ac","outline": "#9c8f79",
+          "outline-variant": "#504533","error": "#ffb4ab","secondary": "#b6ccbf",
+        },
+        fontFamily: { "headline": ["Inter"], "body": ["Inter"], "label": ["Space Grotesk"] },
+        borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24; vertical-align: middle; }
+  .text-glow { text-shadow: 0 0 20px rgba(238, 177, 3, 0.4); }
+  input:focus, select:focus, textarea:focus { outline: none; }
+  .step { display: none; }
+  .step.active { display: block; }
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+<!-- Nav -->
+<nav class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-xl border-b border-outline-variant/10 h-20">
+  <div class="flex justify-between items-center h-full px-8 max-w-[1440px] mx-auto">
+    <a href="index.html" class="text-2xl font-black tracking-tighter text-[#E5E2E1] uppercase font-headline">YANTRAM</a>
+    <a href="login.html" class="font-label text-xs text-on-surface/50 uppercase tracking-widest hover:text-primary transition-colors">Already have an account? Login →</a>
+  </div>
+</nav>
+
+<main class="flex-1 pt-28 px-4 pb-16">
+  <div class="max-w-2xl mx-auto">
+
+    <!-- Header -->
+    <div class="mb-10">
+      <span class="font-label text-primary uppercase tracking-[0.3em] text-xs block mb-3">For Builders</span>
+      <h1 class="text-5xl font-headline font-black tracking-tighter">POST YOUR FIRST <span class="text-primary text-glow">REQUEST</span></h1>
+      <p class="text-on-surface/50 mt-4 font-light">Join 1,200+ active sites already on the Yantram platform.</p>
+    </div>
+
+    <!-- Progress Steps -->
+    <div class="flex items-center gap-2 mb-12">
+      <div id="prog-1" class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-lg bg-primary text-on-primary flex items-center justify-center font-label font-black text-sm">1</div>
+        <span class="font-label text-xs uppercase tracking-widest text-primary hidden sm:block">Account</span>
+      </div>
+      <div class="flex-1 h-px bg-outline-variant/30 mx-2"></div>
+      <div id="prog-2" class="flex items-center gap-2">
+        <div id="prog-2-dot" class="w-8 h-8 rounded-lg bg-surface-container-high text-on-surface/30 flex items-center justify-center font-label font-black text-sm">2</div>
+        <span id="prog-2-label" class="font-label text-xs uppercase tracking-widest text-on-surface/30 hidden sm:block">Project</span>
+      </div>
+      <div class="flex-1 h-px bg-outline-variant/30 mx-2"></div>
+      <div id="prog-3" class="flex items-center gap-2">
+        <div id="prog-3-dot" class="w-8 h-8 rounded-lg bg-surface-container-high text-on-surface/30 flex items-center justify-center font-label font-black text-sm">3</div>
+        <span id="prog-3-label" class="font-label text-xs uppercase tracking-widest text-on-surface/30 hidden sm:block">Request</span>
+      </div>
+    </div>
+
+    <!-- Step 1: Account Details -->
+    <div id="step1" class="step active bg-surface-container-low p-10 rounded-lg space-y-6">
+      <h2 class="font-headline font-black text-2xl uppercase tracking-tighter mb-6">Your Details</h2>
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div>
+          <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">First Name *</label>
+          <input type="text" required placeholder="Rahul"
+            class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors placeholder:text-on-surface/20 text-sm"/>
+        </div>
+        <div>
+          <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Last Name *</label>
+          <input type="text" required placeholder="Sharma"
+            class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors placeholder:text-on-surface/20 text-sm"/>
+        </div>
+      </div>
+      <div>
+        <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Company / Firm Name *</label>
+        <input type="text" required placeholder="Sharma Constructions Pvt. Ltd."
+          class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors placeholder:text-on-surface/20 text-sm"/>
+      </div>
+      <div>
+        <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Work Email *</label>
+        <input type="email" required placeholder="rahul@sharmaconst.com"
+          class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors placeholder:text-on-surface/20 text-sm"/>
+      </div>
+      <div>
+        <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Mobile Number *</label>
+        <input type="tel" required placeholder="+91 98765 43210"
+          class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors placeholder:text-on-surface/20 text-sm"/>
+      </div>
+      <div>
+        <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Password *</label>
+        <input type="password" required placeholder="Min. 8 characters"
+          class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors placeholder:text-on-surface/20 text-sm"/>
+      </div>
+      <button onclick="nextStep(2)" class="w-full bg-gradient-to-br from-primary-container to-primary text-on-primary font-headline font-black py-4 rounded-lg uppercase tracking-widest text-sm hover:opacity-90 transition-opacity active:scale-95">
+        Continue to Project Details →
+      </button>
+      <p class="text-center font-label text-xs text-on-surface/30 uppercase tracking-widest">
+        Already have an account? <a href="login.html" class="text-primary hover:text-primary-container transition-colors">Login</a>
+      </p>
+    </div>
+
+    <!-- Step 2: Project Details -->
+    <div id="step2" class="step bg-surface-container-low p-10 rounded-lg space-y-6">
+      <h2 class="font-headline font-black text-2xl uppercase tracking-tighter mb-6">Project Details</h2>
+      <div>
+        <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Project Name *</label>
+        <input type="text" required placeholder="Greenwood Residences Phase 2"
+          class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors placeholder:text-on-surface/20 text-sm"/>
+      </div>
+      <div>
+        <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Project Type *</label>
+        <select class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors text-sm">
+          <option value="">Select type...</option>
+          <option>Residential — Apartments</option>
+          <option>Residential — Villas</option>
+          <option>Commercial — Office</option>
+          <option>Commercial — Retail</option>
+          <option>Industrial</option>
+          <option>Infrastructure</option>
+        </select>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div>
+          <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Site City *</label>
+          <input type="text" required placeholder="Bangalore"
+            class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors placeholder:text-on-surface/20 text-sm"/>
+        </div>
+        <div>
+          <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Project Scale</label>
+          <select class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors text-sm">
+            <option value="">Select...</option>
+            <option>Small (under ₹1 Cr)</option>
+            <option>Medium (₹1–10 Cr)</option>
+            <option>Large (₹10–100 Cr)</option>
+            <option>Enterprise (₹100 Cr+)</option>
+          </select>
+        </div>
+      </div>
+      <div>
+        <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Site Address</label>
+        <textarea rows="2" placeholder="Survey No. 45, Whitefield, Bangalore – 560066"
+          class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors placeholder:text-on-surface/20 text-sm resize-none"></textarea>
+      </div>
+      <div class="flex gap-4">
+        <button onclick="nextStep(1)" class="flex-1 border border-outline/20 text-on-surface/70 font-headline font-bold py-3 rounded-lg uppercase tracking-wider text-sm hover:bg-surface-bright transition-colors">← Back</button>
+        <button onclick="nextStep(3)" class="flex-1 bg-gradient-to-br from-primary-container to-primary text-on-primary font-headline font-black py-3 rounded-lg uppercase tracking-widest text-sm hover:opacity-90 transition-opacity">Continue →</button>
+      </div>
+    </div>
+
+    <!-- Step 3: Post Request -->
+    <div id="step3" class="step bg-surface-container-low p-10 rounded-lg space-y-6">
+      <h2 class="font-headline font-black text-2xl uppercase tracking-tighter mb-6">What Do You Need?</h2>
+
+      <!-- Need type -->
+      <div>
+        <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-3">Category *</label>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+          <label class="category-card cursor-pointer">
+            <input type="checkbox" class="sr-only" onchange="toggleCard(this)"/>
+            <div class="bg-surface-container-high p-4 rounded-lg text-center border-2 border-transparent transition-all hover:border-primary/40">
+              <span class="material-symbols-outlined text-2xl text-primary block mb-2">precision_manufacturing</span>
+              <span class="font-label text-xs uppercase tracking-widest">Equipment</span>
+            </div>
+          </label>
+          <label class="category-card cursor-pointer">
+            <input type="checkbox" class="sr-only" onchange="toggleCard(this)"/>
+            <div class="bg-surface-container-high p-4 rounded-lg text-center border-2 border-transparent transition-all hover:border-primary/40">
+              <span class="material-symbols-outlined text-2xl text-primary block mb-2">inventory_2</span>
+              <span class="font-label text-xs uppercase tracking-widest">Materials</span>
+            </div>
+          </label>
+          <label class="category-card cursor-pointer">
+            <input type="checkbox" class="sr-only" onchange="toggleCard(this)"/>
+            <div class="bg-surface-container-high p-4 rounded-lg text-center border-2 border-transparent transition-all hover:border-primary/40">
+              <span class="material-symbols-outlined text-2xl text-primary block mb-2">local_shipping</span>
+              <span class="font-label text-xs uppercase tracking-widest">Transport</span>
+            </div>
+          </label>
+          <label class="category-card cursor-pointer">
+            <input type="checkbox" class="sr-only" onchange="toggleCard(this)"/>
+            <div class="bg-surface-container-high p-4 rounded-lg text-center border-2 border-transparent transition-all hover:border-primary/40">
+              <span class="material-symbols-outlined text-2xl text-primary block mb-2">engineering</span>
+              <span class="font-label text-xs uppercase tracking-widest">Labour</span>
+            </div>
+          </label>
+          <label class="category-card cursor-pointer">
+            <input type="checkbox" class="sr-only" onchange="toggleCard(this)"/>
+            <div class="bg-surface-container-high p-4 rounded-lg text-center border-2 border-transparent transition-all hover:border-primary/40">
+              <span class="material-symbols-outlined text-2xl text-primary block mb-2">credit_card</span>
+              <span class="font-label text-xs uppercase tracking-widest">Credit</span>
+            </div>
+          </label>
+          <label class="category-card cursor-pointer">
+            <input type="checkbox" class="sr-only" onchange="toggleCard(this)"/>
+            <div class="bg-surface-container-high p-4 rounded-lg text-center border-2 border-transparent transition-all hover:border-primary/40">
+              <span class="material-symbols-outlined text-2xl text-primary block mb-2">more_horiz</span>
+              <span class="font-label text-xs uppercase tracking-widest">Other</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <div>
+        <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Describe Your Need *</label>
+        <textarea rows="4" required placeholder="e.g. Need 1 excavator (20-tonne) for 3 weeks starting April 5th, Whitefield site. Preferably with operator."
+          class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors placeholder:text-on-surface/20 text-sm resize-none"></textarea>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div>
+          <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Required From</label>
+          <input type="date" class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors text-sm"/>
+        </div>
+        <div>
+          <label class="font-label text-xs uppercase tracking-widest text-on-surface/50 block mb-2">Budget (approx.)</label>
+          <input type="text" placeholder="₹ 2,50,000" class="w-full bg-surface-container-highest text-on-surface px-4 py-3 rounded-lg border-b-2 border-transparent focus:border-primary transition-colors placeholder:text-on-surface/20 text-sm"/>
+        </div>
+      </div>
+
+      <div class="flex gap-4">
+        <button onclick="nextStep(2)" class="flex-1 border border-outline/20 text-on-surface/70 font-headline font-bold py-3 rounded-lg uppercase tracking-wider text-sm hover:bg-surface-bright transition-colors">← Back</button>
+        <button onclick="submitRequest()" class="flex-1 bg-gradient-to-br from-primary-container to-primary text-on-primary font-headline font-black py-3 rounded-lg uppercase tracking-widest text-sm hover:opacity-90 transition-opacity">Post Request</button>
+      </div>
+    </div>
+
+    <!-- Success State (hidden) -->
+    <div id="successState" class="hidden bg-surface-container-low p-16 rounded-lg text-center">
+      <div class="w-20 h-20 bg-primary rounded-lg mx-auto mb-6 flex items-center justify-center">
+        <span class="material-symbols-outlined text-on-primary text-4xl">check</span>
+      </div>
+      <h2 class="text-3xl font-headline font-black uppercase tracking-tighter mb-4">Request Posted!</h2>
+      <p class="text-on-surface/60 font-light mb-8 max-w-sm mx-auto">Verified vendors will start bidding within minutes. You'll receive notifications via email and SMS.</p>
+      <a href="index.html" class="inline-block bg-gradient-to-br from-primary-container to-primary text-on-primary font-headline font-black px-8 py-3 rounded-lg uppercase tracking-wider text-sm hover:opacity-90 transition-opacity">Back to Home</a>
+    </div>
+
+  </div>
+</main>
+
+<script>
+  function nextStep(n) {
+    document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+    document.getElementById('step' + n)?.classList.add('active');
+    // Update progress dots
+    [1,2,3].forEach(i => {
+      const dot = document.getElementById('prog-' + i + '-dot') || document.querySelector('#prog-' + i + ' div');
+      const label = document.getElementById('prog-' + i + '-label') || document.querySelector('#prog-' + i + ' span:last-child');
+      if (dot) {
+        if (i <= n) { dot.className = 'w-8 h-8 rounded-lg bg-primary text-on-primary flex items-center justify-center font-label font-black text-sm'; }
+        else { dot.className = 'w-8 h-8 rounded-lg bg-surface-container-high text-on-surface/30 flex items-center justify-center font-label font-black text-sm'; }
+      }
+      if (label) {
+        label.className = i <= n
+          ? 'font-label text-xs uppercase tracking-widest text-primary hidden sm:block'
+          : 'font-label text-xs uppercase tracking-widest text-on-surface/30 hidden sm:block';
+      }
+    });
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+  function toggleCard(input) {
+    const card = input.nextElementSibling;
+    if (input.checked) { card.classList.add('border-primary'); card.classList.remove('border-transparent'); }
+    else { card.classList.remove('border-primary'); card.classList.add('border-transparent'); }
+  }
+  function submitRequest() {
+    document.getElementById('step3').classList.remove('active');
+    document.getElementById('successState').classList.remove('hidden');
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+</script>
+</body>
+</html>
